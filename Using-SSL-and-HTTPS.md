@@ -1,5 +1,3 @@
-## Using SSL and HTTPS
-
 You should avoid using HTTP (no encryption) in most cases. This page explains how to create a SSL certificate
 that will allow you to serve traffic over HTTPS (encrypted), then shows how to use the certificate.
 
